@@ -177,6 +177,7 @@ typedef struct
     {
         bool touchpad_left;
         bool touchpad_right;
+        bool single_surface; // Left and right are the two fingers of one touchpad, each with its own click
     } touchpads;
     struct
     {

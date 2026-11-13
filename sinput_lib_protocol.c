@@ -361,7 +361,7 @@ void _sinput_protocol_generate_features(uint8_t out[64])
     {
         uint8_t touchpad_count = 1;
         uint8_t touchpad_fingers = 2;
-        if(cfg.touchpads.touchpad_right)
+        if(cfg.touchpads.touchpad_right && !cfg.touchpads.single_surface)
         {
             touchpad_count = 2;
         }
